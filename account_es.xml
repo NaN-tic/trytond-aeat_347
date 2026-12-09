@@ -275,34 +275,7 @@ this repository contains the full copyright notices and license terms. -->
         <record model="account.tax.template" id="account_es.iva_rep_ex_form">
             <field name="operation_347">base_amount</field>
         </record>
-        <record model="account.tax.template" id="account_es.iva_rep_4_exento">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_4_exento_bi">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_4_exento_ser">
-            <field name="operation_347">base_amount</field>
-        </record>
         <record model="account.tax.template" id="account_es.iva_rep_5_exento">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_10_exento">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_10_exento_bi">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_10_exento_ser">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_21_exento">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_21_exento_bi">
-            <field name="operation_347">base_amount</field>
-        </record>
-        <record model="account.tax.template" id="account_es.iva_rep_21_exento_ser">
             <field name="operation_347">base_amount</field>
         </record>
         <record model="account.tax.template" id="account_es.iva_ex_art_24_1_sale">
