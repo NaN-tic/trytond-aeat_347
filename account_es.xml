@@ -45,6 +45,9 @@ this repository contains the full copyright notices and license terms. -->
         <record model="account.tax.template" id="account_es.iva_IO_serv">
             <field name="operation_347">exclude_invoice</field>
         </record>
+        <record model="account.tax.template" id="account_es.iva_IC_compras_exento_dda_bc">
+            <field name="operation_347">exclude_invoice</field>
+        </record>
         <record model="account.tax.template" id="account_es.iva_IC_compras_4_bc_1">
             <field name="operation_347">exclude_invoice</field>
         </record>
