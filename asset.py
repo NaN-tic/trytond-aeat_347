@@ -359,6 +359,22 @@ class AssetParty(ModelSQL, ModelView):
     start_date = fields.Date('Start Date')
     end_date = fields.Date('End Date')
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.party:
+            parts.append(self.party.rec_name)
+        if self.asset:
+            parts.append(self.asset.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('party.rec_name', *clause[1:]),
+            ('asset.rec_name', *clause[1:]),
+            ]
+
 
 class InvoiceContract(metaclass=PoolMeta):
     __name__ = 'account.invoice'
