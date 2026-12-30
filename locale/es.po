@@ -1176,3 +1176,171 @@ msgstr "Cancelar"
 msgctxt "wizard_button:aeat.347.reasign,start,reasign:"
 msgid "Reasign"
 msgstr "Reasign"
+
+msgctxt "field:account.invoice.line,invoice_date:"
+msgid "Invoice Date"
+msgstr "Fecha factura"
+
+msgctxt "field:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "Operation Key"
+msgstr "Clave operación"
+
+msgctxt "field:aeat.347.record,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:aeat.347.record,fiscalyear:"
+msgid "Fiscal Year"
+msgstr "Ejercicio fiscal"
+
+msgctxt "field:aeat.347.record,invoice:"
+msgid "Invoice"
+msgstr "Factura"
+
+msgctxt "field:aeat.347.record,party_record:"
+msgid "Party Record"
+msgstr "Registro de Tercero"
+
+msgctxt "field:aeat.347.record,party_tax_identifier:"
+msgid "Party Tax Identifier"
+msgstr "Identificador fiscal del tercero"
+
+msgctxt "field:aeat.347.record,year:"
+msgid "Year"
+msgstr "Año"
+
+msgctxt "field:aeat.347.report,fiscalyear:"
+msgid "Fiscal Year"
+msgstr "Ejercicio fiscal"
+
+msgctxt "field:product.product,aeat347_party:"
+msgid "347 Party"
+msgstr "Tercero del modelo 347"
+
+msgctxt "field:product.product,aeat347_property:"
+msgid "347 Property"
+msgstr "Inmueble del modelo 347"
+
+msgctxt "model:aeat.347.reasign.end,string:"
+msgid "Aeat 347 Reasign End"
+msgstr "Reasignar AEAT 347 Fin"
+
+msgctxt "model:aeat.347.reasign.start,string:"
+msgid "Aeat 347 Reasign Start"
+msgstr "Reasignar AEAT 347 Inicio"
+
+msgctxt "model:aeat.347.report,string:"
+msgid "Aeat 347 Report"
+msgstr "Informe AEAT 347"
+
+msgctxt "model:aeat.347.report.party,string:"
+msgid "Aeat 347 Report Party"
+msgstr "Registro de tercero AEAT 347"
+
+msgctxt "model:aeat.347.report.party-account.invoice,string:"
+msgid "Aeat 347 Report Party - Account Invoice"
+msgstr "AEAT 347 Registro de Tercero - Factura"
+
+msgctxt "model:aeat.347.report.property,string:"
+msgid "Aeat 347 Report Property"
+msgstr "Registro de propiedad AEAT 347"
+
+msgctxt "model:aeat.347.report.property-account.invoice.line,string:"
+msgid "Aeat 347 Report Property - Account Invoice Line"
+msgstr "AEAT 347 Registro de Propiedad - Línea de Factura"
+
+msgctxt "model:asset.party.party,string:"
+msgid "Asset Party"
+msgstr "Tercero del activo"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "A - Good and service adquisitions above limit (1)"
+msgstr "A - Adquisiciones de bienes y servicios superiores al límite (1)"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "B - Good and service deliveries above limit (1)"
+msgstr "B - Entregas de bienes y servicios superiores al límite (1)"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "C - Money collection on behavlf of third parties above limit (3)"
+msgstr "C - Cobros por cuenta de terceros superiores al límite (3)"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "D - Adquisitions by Public Institutions (...) above limit (1)"
+msgstr "D - Adquisiciones de instituciones públicas superiores al límite (1)"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "E - Grants and help made by public institutions above limit (1)"
+msgstr ""
+"E - Subvenciones y ayudas satisfechas por administraciones públicas "
+"superiores al límite (1)"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "F - Travel Agency Sales"
+msgstr "F - Ventas a agencias de viajes"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "G - Travel Agency Purchases"
+msgstr "G - Compras a agencias de viajes"
+
+msgctxt "selection:aeat.347.reasign.records.start,aeat347_operation_key:"
+msgid "Leave Empty"
+msgstr "Dejar en blanco"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "A - Good and service adquisitions above limit (1)"
+msgstr "A - Adquisiciones de bienes y servicios superiores al límite (1)"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "B - Good and service deliveries above limit (1)"
+msgstr "B - Entregas de bienes y servicios superiores al límite (1)"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "C - Money collection on behavlf of third parties above limit (3)"
+msgstr "C - Cobros por cuenta de terceros superiores al límite (3)"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "D - Adquisitions by Public Institutions (...) above limit (1)"
+msgstr "D - Adquisiciones de instituciones públicas superiores al límite (1)"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "E - Grants and help made by public institutions above limit (1)"
+msgstr ""
+"E - Subvenciones y ayudas satisfechas por administraciones públicas "
+"superiores al límite (1)"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "F - Travel Agency Sales"
+msgstr "F - Ventas a agencias de viajes"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "G - Travel Agency Purchases"
+msgstr "G - Compras a agencias de viajes"
+
+msgctxt "selection:aeat.347.record,operation_key:"
+msgid "Leave Empty"
+msgstr "Dejar en blanco"
+
+msgctxt "wizard_button:aeat.347.reasign.records,done,end:"
+msgid "Ok"
+msgstr "De acuerdo"
+
+msgctxt "wizard_button:aeat.347.reasign.records,start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "wizard_button:aeat.347.reasign.records,start,reasign:"
+msgid "Reasign"
+msgstr "Reasignar"
+
+msgctxt "wizard_button:aeat.347.recalculate.records,done,end:"
+msgid "Ok"
+msgstr "De acuerdo"
+
+msgctxt "wizard_button:aeat.347.recalculate.records,start,calculate:"
+msgid "Calculate"
+msgstr "Calcular"
+
+msgctxt "wizard_button:aeat.347.recalculate.records,start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
